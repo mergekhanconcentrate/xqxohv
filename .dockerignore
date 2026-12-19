@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# The image needs the package, configs/ (the demo scenario and the journal template) and
+# the pinned requirements; nothing else.
+*
+!src/markout/
+!configs/
+!deploy/requirements-desk.txt
+**/__pycache__
+**/*.so
+**/*.pyc
